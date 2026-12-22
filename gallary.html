@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Gallery | Ifunda Technical Secondary School (S0108)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">IFUNDA <span>TECH</span> (S0108)</a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav>
+        <ul id="navLinks">
+          <li><a href="index.html">Home &amp; About</a></li>
+          <li><a href="academics.html">Academics &amp; Trades</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Campus &amp; Workshop Gallery</h1>
+      <p>Explore our engineering workshops, science laboratories, dormitories, and sports facilities</p>
+    </div>
+
+    <section>
+      <div class="tabs">
+        <button class="tab-btn active" onclick="filterGallery(event, 'all')">All Photos</button>
+        <button class="tab-btn" onclick="filterGallery(event, 'workshops')">Engineering Workshops</button>
+        <button class="tab-btn" onclick="filterGallery(event, 'academics')">Labs &amp; Classrooms</button>
+        <button class="tab-btn" onclick="filterGallery(event, 'campus')">Campus &amp; Sports</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="workshops" onclick="openLightbox(this)">
+          <img src="electrical.jpg">
+          <div class="caption">
+            <h3>Electrical &amp; Solar Workshop</h3>
+            <p>Practical circuit wiring and solar installation training for NVA students.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="workshops" onclick="openLightbox(this)">
+          <img src="mechanical.jpg">
+          <div class="caption">
+            <h3>Mechanical &amp; Auto Electrics</h3>
+            <p>Lathe machines, welding bays, and automotive electrical diagnostics.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="workshops" onclick="openLightbox(this)">
+          <img src="plumbing.jpg">
+          <div class="caption">
+            <h3>Civil, Plumbing &amp; Woodwork</h3>
+            <p>Hands-on pipe fitting, masonry, and industrial wood processing facilities.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics" onclick="openLightbox(this)">
+          <img src="labaratory.jpg">
+          <div class="caption">
+            <h3>Science Laboratories</h3>
+            <p>Fully equipped Physics, Chemistry, and Biology labs for O &amp; A-Level practicals.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="academics" onclick="openLightbox(this)">
+          <img src="drawing.jpg">
+          <div class="caption">
+            <h3>Technical Drawing &amp; ICT</h3>
+            <p>Engineering drafting studios and computer rooms supporting STEM coursework.</p>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="campus" onclick="openLightbox(this)">
+          <img src="images.jpg">
+          <div class="caption">
+            <h3>Main Campus &amp; Boarding</h3>
+            <p>Scenic campus environment located 45 km from Iringa Town along the T1 Highway.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <span class="close-btn">&times;</span>
+    <img id="lightbox-img" src="" alt="Expanded view" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <footer>
+    <p>&copy; <span id="yr"></span> Ifunda Technical Secondary School (S0108) &mdash; Iringa, Tanzania.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Ifunda Technical Secondary School</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="logo">IFUNDA <span>TECH</span> (S0108)</a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">&#9776;</button>
+      <nav>
+        <ul id="navLinks">
+          <li><a href="index.html">Home &amp; About</a></li>
+          <li><a href="academics.html">Academics &amp; Trades</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Contact &amp; Campus Directions</h1>
+      <p>Get in touch with the administration office in Ifunda, Iringa</p>
+    </div>
+
+    <section>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>School Administration Contacts</h3>
+          <p><strong>Postal Address:</strong> P.O. Box 11, Ifunda, Iringa, Tanzania</p>
+          <p><strong>NECTA Centre Code:</strong> S0108</p>
+          <p><strong>Headmaster Office:</strong> +255 763 401 829</p>
+          <p><strong>Deputy Headmaster:</strong> +255 769 740 691</p>
+          <p><strong>General Inquiries:</strong> +255 719 484 090</p>
+          <hr style="margin: 1rem 0; border: 0; border-top: 1px solid #e5e7eb;" />
+          <h3>How to Reach Campus</h3>
+          <p>Ifunda Technical Secondary School sits <strong>45 km southwest of Iringa Town</strong> directly along the main Iringa–Mbeya (T1) highway.</p>
+          <p style="margin-top: 0.5rem;">Board any bus heading toward Makambako or Mbeya from Iringa (Ipogoro/Igumbilo) and alight at <strong>Ifunda Shule</strong>.</p>
+        </div>
+
+        <div class="card">
+          <h3>Send an Inquiry</h3>
+          <form onsubmit="handleForm(event)">
+            <input type="text" placeholder="Full Name (Parent / Guardian / Student)" required />
+            <input type="tel" placeholder="Phone Number (e.g., +255 7...)" required />
+            <select required>
+              <option value="">-- Select Inquiry Topic --</option>
+              <option value="admissions">Form I / Form V Admissions</option>
+              <option value="trades">Technical Trades &amp; Academics</option>
+              <option value="alumni">Alumni &amp; Transcripts</option>
+              <option value="other">General Inquiry</option>
+            </select>
+            <textarea rows="4" placeholder="Write your message here..." required></textarea>
+            <button type="submit">Submit Message</button>
+            <p id="formMsg" style="color: var(--secondary); font-weight: 600;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="yr"></span> Ifunda Technical Secondary School (S0108) &mdash; Iringa, Tanzania.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
